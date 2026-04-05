@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório de Ocorrências - Arquivo 17</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #2c2a25;
+        }
+
+        .paper {
+            background: radial-gradient(circle, #f3ebd3 40%, #d8c494 100%);
+            width: 100%;
+            max-width: 650px;
+            min-height: 850px;
+            padding: 60px 50px;
+            box-sizing: border-box;
+            position: relative;
+            box-shadow: 2px 5px 15px rgba(0,0,0,0.6);
+            overflow: hidden;
+            line-height: 1.5;
+        }
+
+        /* Dobra no meio */
+        .fold {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: rgba(0, 0, 0, 0.03);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1), 0 -1px 2px rgba(255,255,255,0.4);
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        /* Grampo torto */
+        .staple {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            width: 25px;
+            height: 3px;
+            background: linear-gradient(to bottom, #888, #555);
+            transform: rotate(-18deg);
+            box-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+            border-radius: 1px;
+            z-index: 10;
+        }
+
+        /* Mancha de café */
+        .coffee-stain {
+            position: absolute;
+            bottom: 120px;
+            right: 40px;
+            width: 110px;
+            height: 100px;
+            border-radius: 50% 45% 55% 40%;
+            border: 4px solid rgba(101, 56, 17, 0.2);
+            background: rgba(101, 56, 17, 0.05);
+            box-shadow: inset 0 0 15px rgba(101, 56, 17, 0.1);
+            pointer-events: none;
+            z-index: 5;
+        }
+        
+        .coffee-stain::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: -15px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid rgba(101, 56, 17, 0.15);
+        }
+
+        /* Carimbo apagado */
+        .stamp {
+            position: absolute;
+            top: 120px;
+            right: 50px;
+            width: 140px;
+            height: 140px;
+            border: 3px dashed rgba(180, 40, 40, 0.15);
+            border-radius: 50%;
+            color: rgba(180, 40, 40, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 12px;
+            transform: rotate(23deg);
+            pointer-events: none;
+            z-index: 4;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        /* Efeitos no texto */
+        .moisture-blur {
+            color: transparent;
+            text-shadow: 0 0 6px rgba(44, 42, 37, 0.8);
+            user-select: none;
+        }
+
+        .ink-smudge {
+            color: transparent;
+            background-color: #2c2a25;
+            opacity: 0.75;
+            filter: blur(1.5px);
+            border-radius: 2px;
+            user-select: none;
+        }
+
+        /* Assinatura irreconhecível */
+        .signature-smudge {
+            display: inline-block;
+            color: transparent;
+            background: #1a1a1a;
+            width: 90px;
+            height: 16px;
+            border-radius: 30% 10% 60% 20%;
+            filter: blur(3px) contrast(1.5);
+            transform: rotate(-3deg);
+            user-select: none;
+            vertical-align: middle;
+        }
+
+        /* Tipografia e Layout */
+        h1, h2, h3 {
+            text-align: center;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        h2 { font-size: 18px; }
+        h3 { font-size: 16px; margin-bottom: 30px; }
+        h1 { font-size: 18px; margin-bottom: 5px; text-decoration: underline; }
+
+        .classification {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ol {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="paper">
+        <div class="staple"></div>
+        <div class="fold"></div>
+        <div class="coffee-stain"></div>
+        <div class="stamp">PREFEITURA DE SANTA DÁLIA<br><br>ARQUIVADO</div>
+
+        <h2>PREFEITURA MUNICIPAL DE SANTA DÁLIA</h2>
+        <h3>DEPARTAMENTO DE SEGURANÇA E REGISTRO CIVIL</h3>
+
+        <h1>RELATÓRIO DE OCORRÊNCIAS - ARQUIVO 17</h1>
+        <p class="classification">CLASSIFICAÇÃO: USO INTERNO</p>
+
+        <p><strong>Data:</strong> 14/08</p>
+        <p><strong>Horário de registro:</strong> 23:10</p>
+        <p><strong>Responsável:</strong> Delegado <span class="signature-smudge">XXXXXXXX</span></p>
+
+        <p><strong>Resumo:</strong><br>
+        Foram registrados três desaparecimentos em <span class="ink-smudge">intervalo de 48 horas</span>, todos ocorridos em pontos distintos da zona urbana. Os relatos dos familiares apresentam <span class="moisture-blur">padrão semelhante: a vítima foi vista pela última vez</span> em ambiente comum e, em seguida, não houve mais contato.</p>
+
+        <p><strong>Observações preliminares:</strong></p>
+        <ol>
+            <li>Nenhuma testemunha conseguiu descrever <span class="moisture-blur">com precisão o suposto agressor.</span></li>
+            <li>Dois dos relatos mencionam odor forte, semelhante a <span class="ink-smudge">carne em decomposição</span>.</li>
+            <li>Uma das câmeras da rua central apresentou falha exatamente no momento do desaparecimento.</li>
+            <li>Há presença recorrente de <span class="ink-smudge">ruído metálico</span> nos áudios de registro, apesar de não existir fonte aparente.</li>
+        </ol>
+
+        <p><strong>Encaminhamento:</strong><br>
+        Solicita-se investigação discreta. <span class="moisture-blur">Evitar alarde junto à população.</span><br>
+        O caso será reavaliado apenas se surgirem novas ocorrências.</p>
+
+        <br>
+        <p><strong>Assinatura:</strong><br>
+        <span class="signature-smudge">XXXXXXXXXXXX</span></p>
+    </div>
+
+</body>
+</html>
